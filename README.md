@@ -11,13 +11,13 @@
 
 ## 🧭 What I work on
 
-| | |
-|---|---|
-| ☁️ **Infrastructure** | Kubernetes platforms on AWS EKS, Azure and Google Cloud · infrastructure as code · CI/CD |
-| 💻 **Software** | Python and Node.js services · REST and SOAP APIs · event-driven integration · POS, ERP and bank integration |
-| 🗄️ **Data** | Data lakes and warehouses · Kafka and Airflow pipelines · data governance · Power BI and Microsoft Fabric |
-| 🤖 **AI** | Customer lifetime value and propensity models · AI assistants on Azure AI Foundry |
-| 🏢 **Enterprise applications** | SAP S/4HANA, BTP and BW · Microsoft Dynamics 365 |
+<table>
+  <tr><th align="left">☁️ Infrastructure</th><td>Kubernetes platforms on AWS EKS, Azure and Google Cloud · infrastructure as code · CI/CD</td></tr>
+  <tr><th align="left">💻 Software</th><td>Python and Node.js services · REST and SOAP APIs · event-driven integration · POS, ERP and bank integration</td></tr>
+  <tr><th align="left">🗄️ Data</th><td>Data lakes and warehouses · Kafka and Airflow pipelines · data governance · Power BI and Microsoft Fabric</td></tr>
+  <tr><th align="left">🤖 AI</th><td>Customer lifetime value and propensity models · AI assistants on Azure AI Foundry</td></tr>
+  <tr><th align="left">🏢 Enterprise</th><td>SAP S/4HANA, BTP and BW · Microsoft Dynamics 365</td></tr>
+</table>
 
 ## 🛠️ Tech stack
 
