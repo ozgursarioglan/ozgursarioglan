@@ -28,11 +28,11 @@
 | 📦 | **SAP replenishment** with Invent Analytics across 780+ stores | On-shelf availability **+30%** · excess stock **−40%** |
 | 🧾 | **ERPOS V2** in-store POS platform | **600+ stores** in Turkey, Morocco and Russia |
 
-## 🔭 Side project: zscout
+## 🔭 Side project: zapscope
 
-An open-source scanner for companies on **SAP ECC**. It reads exported custom ABAP offline, flags what breaks or changes in **S/4HANA**, and estimates the work. With usage data it separates the code people run from the code nobody has touched in a year.
+An early-stage open-source scanner for companies on **SAP ECC** whose system carries so much custom Z code that people call it a "ZAP". It reads exported custom ABAP offline and flags a first set of known **S/4HANA** changes: removed tables, obsolete transactions and SQL that relies on row order. Matching against usage data and effort estimates are in progress.
 
-> Already run on 600,000+ lines of real custom code. Repository coming soon.
+> Prototype, tried on public ABAP repositories. The rule catalog is still small. Repository coming soon.
 
 ## 🛠️ Tech stack
 
