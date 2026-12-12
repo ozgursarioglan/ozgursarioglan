@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" role="img" aria-labelledby="t">
+  <title id="t">Özgür SARIOĞLAN (Ozgur SARIOGLAN): Software, AI, Data, Platform, Digital Transformation, Business Solutions</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a1b27"/>
+      <stop offset="0.5" stop-color="#24283b"/>
+      <stop offset="1" stop-color="#4a76c9"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; text-anchor: middle; fill: #ffffff; }
+    .name { font-size: 62px; font-weight: 700; letter-spacing: 0.5px; }
+    .areas { font-size: 21px; font-weight: 500; letter-spacing: 0.4px; fill: #dfe7fb; }
+    .a { animation: a 9s ease-in-out infinite; }
+    .b { animation: b 9s ease-in-out infinite; opacity: 0; }
+    @keyframes a { 0%, 42% { opacity: 1; } 50%, 92% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes b { 0%, 42% { opacity: 0; } 50%, 92% { opacity: 1; } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .a, .b { animation: none; } }
+  </style>
+  <path fill="url(#g)" d="M0 0H1000V205C860 238 700 176 500 205C320 231 140 236 0 208Z"/>
+  <text class="name a" x="500" y="104">Özgür SARIOĞLAN</text>
+  <text class="name b" x="500" y="104">Ozgur SARIOGLAN</text>
+  <text class="areas" x="500" y="152">Software  ·  AI  ·  Data  ·  Platform  ·  Digital Transformation  ·  Business Solutions</text>
+</svg>
