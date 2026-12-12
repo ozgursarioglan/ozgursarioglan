@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1a1b27,50:24283b,100:70a5fd&text=%C3%96zg%C3%BCr%20Sar%C4%B1o%C4%9Flan&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=Senior%20Engineering%20Manager%20%C2%B7%20Data%20Platforms%20%C2%B7%20Cloud%20%C2%B7%20BI&descAlignY=56&descSize=19&animation=fadeIn" width="100%" alt="Özgür Sarıoğlan — Senior Engineering Manager · Data Platforms · Cloud · BI" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1200&color=70A5FD&center=true&vCenter=true&width=720&height=44&lines=I+build+data+platforms+and+the+teams+that+run+them;75+TB+%C2%B7+18+source+systems+%C2%B7+780%2B+stores;AWS+EKS+%C2%B7+Azure+%C2%B7+Airflow+%C2%B7+Kafka+%C2%B7+Power+BI;Now+building+zscout+for+SAP+ECC+teams" alt="I build data platforms and the teams that run them" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1200&color=70A5FD&center=true&vCenter=true&width=720&height=44&lines=I+build+data+platforms+and+the+teams+that+run+them;75+TB+%C2%B7+18+source+systems+%C2%B7+780%2B+stores;AWS+EKS+%C2%B7+Azure+%C2%B7+Airflow+%C2%B7+Kafka+%C2%B7+Power+BI;Now+building+zapscope+for+SAP+ECC+teams" alt="I build data platforms and the teams that run them" />
 
 <a href="https://www.linkedin.com/in/ozgursarioglan"><img src="https://img.shields.io/badge/LinkedIn-ozgursarioglan-70a5fd?style=for-the-badge&labelColor=1a1b27" alt="LinkedIn" /></a>
 <img src="https://komarev.com/ghpvc/?username=ozgursarioglan&label=Profile%20views&color=70a5fd&style=for-the-badge" alt="Profile views" />
