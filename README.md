@@ -63,11 +63,6 @@ An open-source scanner for companies on **SAP ECC**. It reads exported custom AB
 
 <img src="https://streak-stats.demolab.com?user=ozgursarioglan&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ozgursarioglan/ozgursarioglan/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/ozgursarioglan/ozgursarioglan/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
-</picture>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:1a1b27,50:24283b,100:70a5fd" width="100%" alt="" />
 
 </div>
