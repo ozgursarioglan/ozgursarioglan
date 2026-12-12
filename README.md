@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Özgür SARIOĞLAN (Ozgur SARIOGLAN): Software, AI, Data, Platform, Digital Transformation, Business Solutions" />
+<a href="https://www.linkedin.com/in/ozgursarioglan"><img src="assets/header.svg" width="100%" alt="Özgür SARIOĞLAN (Ozgur SARIOGLAN): Software, AI, Data, Platform, Digital Transformation, Business Solutions" /></a>
 
 <a href="https://www.linkedin.com/in/ozgursarioglan"><img src="https://img.shields.io/badge/LinkedIn-ozgursarioglan-70a5fd?style=for-the-badge&labelColor=1a1b27" alt="LinkedIn" /></a>
 <img src="https://komarev.com/ghpvc/?username=ozgursarioglan&label=Profile%20views&color=70a5fd&style=for-the-badge" alt="Profile views" />
