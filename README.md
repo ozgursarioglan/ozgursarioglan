@@ -9,24 +9,15 @@
 
 </div>
 
-## 👋 About me
+## 🧭 What I work on
 
-- 🏰 **Senior Manager, Data Platforms, BI & Software Engineering** at The Land of Legends, a resort and theme park with 3.5M guests a year
-- 🛍️ Before that, **Head of Engineering** at Gratis: 780+ stores, 18 source systems, 75 TB of data
-- 🧭 10+ years across retail, insurance, manufacturing and hospitality, and I still own the architecture end to end
-- 🎓 M.Sc. Computer Engineering at Yıldız Technical University
-- 📜 Microsoft Certified: Azure Solutions Architect Expert · AWS Certified Solutions Architect – Associate
-- 📍 Istanbul, Turkey
-
-## 🚀 Highlights
-
-| | What | Result |
-|:-:|---|---|
-| 🧬 | **Customer data platform** unifying mobile app, ticketing and hotel systems, with CLV and propensity models | 380K identities · campaign conversion **+35%** |
-| ☸️ | **Application platform on AWS EKS**, one namespace per application | Onboarding **6 weeks → 3 days** · infra cost **−40%** |
-| 🏞️ | **Enterprise data lake** across 18 source systems and 75 TB | Reporting **8 hours → minutes** |
-| 📦 | **SAP replenishment** with Invent Analytics across 780+ stores | On-shelf availability **+30%** · excess stock **−40%** |
-| 🧾 | **ERPOS V2** in-store POS platform | **600+ stores** in Turkey, Morocco and Russia |
+| | |
+|---|---|
+| ☁️ **Infrastructure** | Kubernetes platforms on AWS EKS, Azure and Google Cloud · infrastructure as code · CI/CD |
+| 💻 **Software** | Python and Node.js services · REST and SOAP APIs · event-driven integration · POS, ERP and bank integration |
+| 🗄️ **Data** | Data lakes and warehouses · Kafka and Airflow pipelines · data governance · Power BI and Microsoft Fabric |
+| 🤖 **AI** | Customer lifetime value and propensity models · AI assistants on Azure AI Foundry |
+| 🏢 **Enterprise applications** | SAP S/4HANA, BTP and BW · Microsoft Dynamics 365 |
 
 ## 🛠️ Tech stack
 
