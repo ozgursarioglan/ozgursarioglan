@@ -21,24 +21,13 @@
 
 ## Technology
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,nodejs,react,postgres,kafka,docker,kubernetes,terraform,aws,azure,gcp,githubactions,linux,git&perline=14" alt="Python, Node.js, React, PostgreSQL, Kafka, Docker, Kubernetes, Terraform, AWS, Azure, Google Cloud, GitHub Actions, Linux, Git" />
-
-<img src="https://img.shields.io/badge/Apache%20Airflow-24283b?style=for-the-badge" alt="Apache Airflow" />
-<img src="https://img.shields.io/badge/BigQuery-24283b?style=for-the-badge" alt="BigQuery" />
-<img src="https://img.shields.io/badge/Azure%20Synapse-24283b?style=for-the-badge" alt="Azure Synapse" />
-<img src="https://img.shields.io/badge/Microsoft%20Fabric-24283b?style=for-the-badge" alt="Microsoft Fabric" />
-<img src="https://img.shields.io/badge/Power%20BI-24283b?style=for-the-badge" alt="Power BI" />
-<br />
-<img src="https://img.shields.io/badge/SAP%20S%2F4HANA-24283b?style=for-the-badge" alt="SAP S/4HANA" />
-<img src="https://img.shields.io/badge/SAP%20BTP-24283b?style=for-the-badge" alt="SAP BTP" />
-<img src="https://img.shields.io/badge/SAP%20BW-24283b?style=for-the-badge" alt="SAP BW" />
-<img src="https://img.shields.io/badge/Dynamics%20365-24283b?style=for-the-badge" alt="Microsoft Dynamics 365" />
-<img src="https://img.shields.io/badge/Oracle-24283b?style=for-the-badge" alt="Oracle" />
-<img src="https://img.shields.io/badge/SQL%20Server-24283b?style=for-the-badge" alt="SQL Server" />
-
-</div>
+<table>
+  <tr><th align="left">Cloud&nbsp;&amp;&nbsp;platform</th><td><img src="https://img.shields.io/badge/AWS-24283b?style=for-the-badge" alt="AWS" /> <img src="https://img.shields.io/badge/Microsoft%20Azure-24283b?style=for-the-badge" alt="Microsoft Azure" /> <img src="https://img.shields.io/badge/Google%20Cloud-24283b?style=for-the-badge" alt="Google Cloud" /> <img src="https://img.shields.io/badge/Kubernetes-24283b?style=for-the-badge" alt="Kubernetes" /> <img src="https://img.shields.io/badge/Docker-24283b?style=for-the-badge" alt="Docker" /> <img src="https://img.shields.io/badge/Terraform-24283b?style=for-the-badge" alt="Terraform" /> <img src="https://img.shields.io/badge/GitHub%20Actions-24283b?style=for-the-badge" alt="GitHub Actions" /></td></tr>
+  <tr><th align="left">Data&nbsp;&amp;&nbsp;AI</th><td><img src="https://img.shields.io/badge/Apache%20Kafka-24283b?style=for-the-badge" alt="Apache Kafka" /> <img src="https://img.shields.io/badge/Apache%20Airflow-24283b?style=for-the-badge" alt="Apache Airflow" /> <img src="https://img.shields.io/badge/BigQuery-24283b?style=for-the-badge" alt="BigQuery" /> <img src="https://img.shields.io/badge/Azure%20Synapse-24283b?style=for-the-badge" alt="Azure Synapse" /> <img src="https://img.shields.io/badge/Microsoft%20Fabric-24283b?style=for-the-badge" alt="Microsoft Fabric" /> <img src="https://img.shields.io/badge/Power%20BI-24283b?style=for-the-badge" alt="Power BI" /> <img src="https://img.shields.io/badge/Azure%20AI%20Foundry-24283b?style=for-the-badge" alt="Azure AI Foundry" /></td></tr>
+  <tr><th align="left">Software</th><td><img src="https://img.shields.io/badge/Python-24283b?style=for-the-badge" alt="Python" /> <img src="https://img.shields.io/badge/Node.js-24283b?style=for-the-badge" alt="Node.js" /> <img src="https://img.shields.io/badge/React-24283b?style=for-the-badge" alt="React" /> <img src="https://img.shields.io/badge/REST%20APIs-24283b?style=for-the-badge" alt="REST APIs" /></td></tr>
+  <tr><th align="left">Databases</th><td><img src="https://img.shields.io/badge/PostgreSQL-24283b?style=for-the-badge" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Oracle-24283b?style=for-the-badge" alt="Oracle" /> <img src="https://img.shields.io/badge/SQL%20Server-24283b?style=for-the-badge" alt="SQL Server" /></td></tr>
+  <tr><th align="left">Enterprise</th><td><img src="https://img.shields.io/badge/SAP%20S%2F4HANA-24283b?style=for-the-badge" alt="SAP S/4HANA" /> <img src="https://img.shields.io/badge/SAP%20BTP-24283b?style=for-the-badge" alt="SAP BTP" /> <img src="https://img.shields.io/badge/SAP%20BW-24283b?style=for-the-badge" alt="SAP BW" /> <img src="https://img.shields.io/badge/Dynamics%20365-24283b?style=for-the-badge" alt="Dynamics 365" /></td></tr>
+</table>
 
 ## GitHub activity
 
